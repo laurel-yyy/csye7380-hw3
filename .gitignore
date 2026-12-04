@@ -1,0 +1,14 @@
+# data & model caches
+data/
+models/
+__pycache__/
+.ipynb_checkpoints/
+# course materials (not mine to republish)
+Assignment_III_VAE.pdf
+VAE on MNIST*.html
+Diffusion_MNIST_StepByStep.ipynb
+flux_labs_handbook.md
+trial_tracker*.ipynb
+# secrets, just in case
+.env
+reports/_staging/
